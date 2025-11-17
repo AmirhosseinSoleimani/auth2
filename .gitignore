@@ -1,0 +1,27 @@
+# Go build
+bin/
+build/
+dist/
+*.test
+
+# Binaries
+user_svc
+*.exe
+*.dll
+*.so
+*.dylib
+
+# IDE / Editor
+.vscode/
+.idea/
+*.iml
+
+# Logs
+logs/
+*.log
+app.log
+
+# Env / Secrets
+.env
+*.env
+.env.*

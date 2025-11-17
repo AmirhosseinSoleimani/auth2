@@ -1,0 +1,15 @@
+root = "."
+
+[build]
+include_ext = ["go", "tpl", "tmpl", "html", "env"]
+exclude_dir = ["vendor", "tmp", "scripts", "docs", ".git", "build"]
+
+pre_cmd = [
+  "powershell -NoProfile -Command \"if (!(Test-Path .\\tmp)) { New-Item -ItemType Directory -Path .\\tmp | Out-Null }\""
+]
+
+cmd = "go build -o ./tmp/main.exe  ./cmd/server"
+bin = "tmp/main.exe"
+
+delay=500
+kill_delay=1000
